@@ -1,0 +1,25 @@
+name: glmsingle_env
+channels:
+  - conda-forge
+  - defaults
+
+dependencies:
+  - python=3.10
+  - pip
+  - setuptools
+  - wheel
+  - numpy
+  - scipy
+  - pandas
+  - matplotlib
+  - seaborn
+  - scikit-learn
+  - joblib
+  - tqdm
+  - pyyaml
+  - h5py
+  - nibabel
+  - nilearn
+  - pip:
+      - git+https://github.com/cvnlab/GLMsingle.git
+      - git+https://github.com/Charestlab/pyslicetime.git
